@@ -14,6 +14,3 @@ members:
   - org.apache.activemq:activemq-spring
   - org.apache.activemq:activemq-all
   - org.apache.activemq:activemq-osgi
-  - org.apache.activemq:activemq-rar
-  - org.apache.activemq:activemq-web-console
-  - org.apache.activemq:apache-activemq
