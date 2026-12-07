@@ -14,3 +14,4 @@ members:
   - org.apache.activemq:activemq-spring
   - org.apache.activemq:activemq-all
   - org.apache.activemq:activemq-osgi
+  - org.apache.activemq:activemq-jaas
