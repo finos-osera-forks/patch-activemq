@@ -15,3 +15,12 @@ members:
   - org.apache.activemq:activemq-all
   - org.apache.activemq:activemq-osgi
   - org.apache.activemq:activemq-jaas
+  - org.apache.activemq:activemq-pool
+  - org.apache.activemq:activemq-kahadb-store
+  - org.apache.activemq:activemq-leveldb-store
+  - org.apache.activemq:activemq-http
+  - org.apache.activemq:activemq-partition
+  - org.apache.activemq:activemq-console
+  - org.apache.activemq:activemq-ra
+  - org.apache.activemq:activemq-runtime-config
+  - org.apache.activemq:activemq-jms-pool
